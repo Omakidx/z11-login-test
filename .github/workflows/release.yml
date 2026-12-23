@@ -34,5 +34,7 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
+      # GitHub sometimes lists the upload a few seconds late, and the next step then fails.
+      - run: sleep 10
       - id: deploy
         uses: actions/deploy-pages@v4
