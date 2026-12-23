@@ -12,5 +12,5 @@ form.addEventListener("submit", async (event) => {
     return;
   }
   sessionStorage.setItem("session", "active");
-  location.assign("/dashboard/");
+  location.assign("/home/");
 });
