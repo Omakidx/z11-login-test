@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Dashboard · Login test</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main id="content" hidden>
+    <h1>Welcome back</h1>
+    <p>You are logged in to the test app.</p>
+  </main>
+  <script type="module">
+    if (sessionStorage.getItem("session") === "active") document.getElementById("content").hidden = false;
+    else location.replace("/");
+  </script>
+</body>
+</html>

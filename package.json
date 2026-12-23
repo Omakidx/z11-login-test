@@ -1,0 +1,1 @@
+{ "name": "z11-login-test", "private": true, "type": "module", "scripts": { "test": "node --test" } }
