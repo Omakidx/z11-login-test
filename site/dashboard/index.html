@@ -13,7 +13,7 @@
     <p>You are logged in to the test app. Everything is working.</p>
   </main>
   <script type="module">
-    if (localStorage.getItem("session") === "active") document.getElementById("content").hidden = false;
+    if (sessionStorage.getItem("session") === "active") document.getElementById("content").hidden = false;
     else location.replace("/");
   </script>
 </body>
